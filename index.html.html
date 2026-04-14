@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDFL JAPAN セミナーのご案内</title>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --brand-050: #F5F1F0;
+            --brand-100: #E9DDDB;
+            --brand-200: #D6BEBB;
+            --brand-300: #B78F8A;
+            --brand-400: #94635E;
+            --brand-500: #6A4040;
+            --brand-600: #5B3535;
+            --brand-700: #4C2D2D;
+            --brand-800: #3E2525;
+            --brand-900: #2E1C1C;
+            --brand-950: #1C1010;
+
+            --background: #FAF9F7;
+            --foreground: #6A4343;
+            --card: rgba(106, 64, 64, 0.04);
+            --primary: #6A4040;
+            --border: rgba(106, 64, 64, 0.08);
+        }
+
+        body {
+            font-family: `Poppins`, sans-serif;
+            background-color: var(--background);
+            color: var(--foreground);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: `Instrument Serif`, serif;
+            font-weight: 400;
+        }
+
+        .preposition {
+            font-style: italic;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(245, 241, 240, 0) 0%, rgba(233, 221, 219, 0.3) 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(106, 64, 64, 0.1);
+        }
+
+        .btn-primary {
+            background-color: var(--brand-500);
+            color: white;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--brand-600);
+            transform: scale(1.02);
+        }
+
+        .section-padding {
+            padding: 80px 20px;
+        }
+
+        .tag {
+            background: var(--brand-100);
+            color: var(--brand-700);
+            padding: 4px 12px;
+            border-radius: 100px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+
+        .kuse-branding {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--brand-500);
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+            font-size: 14px;
+        }
+
+        .kuse-branding:hover {
+            opacity: 0.7;
+            cursor: pointer;
+        }
+
+        .kuse-logo {
+            height: 1.2em;
+        }
+
+        @media (max-width: 768px) {
+            .display-xl { font-size: 40px; }
+            .section-padding { padding: 48px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <nav class="fixed top-0 w-full z-50 bg-[#FAF9F7]/80 backdrop-blur-md border-b border-[rgba(106,64,64,0.08)]">
+        <div class="max-width-[1200px] mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-[#6A4040]"></div>
+                <span class="font-serif text-xl tracking-tight">IDFL JAPAN</span>
+            </div>
+            <a href="#register" class="text-sm font-medium hover:text-[#94635E] transition-colors">お申し込み</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 hero-gradient overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="inline-block tag mb-6 animate-fade-in">2026.08.07 セミナー開催</div>
+            <h1 class="text-6xl md:text-8xl mb-6 leading-tight">
+                    IDFL JAPAN<br>
+                    セミナーのご案内
+            </h1>
+            <p class="text-lg md:text-2xl text-brand-600 mb-10 max-w-2xl mx-auto font-light">
+                実務で活かせるディスカッション型セミナー
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="#details" class="btn-primary">
+                    詳細を見る <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+                <span class="text-sm text-brand-400">会場：IDFL JAPAN オフィス</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section class="section-padding bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl mb-8">
+                <span class="preposition">Discussion</span> Based Learning
+            </h2>
+            <div class="space-y-6 text-brand-700 text-lg leading-relaxed">
+                <p>
+                    この度、IDFL JAPANでは、これまでとは異なる<strong class="text-brand-500 underline decoration-brand-200 underline-offset-4">参加型（グループディスカッション形式）</strong>のセミナーを開催いたします。
+                </p>
+                <p>
+                    本セミナーでは、一方的な講義ではなく、各分野の担当者が各グループに入り、実務ベースでの意見交換を行います。他社の取り組みや実際の運用方法について理解を深め、「実際にどう対応しているのか」「どのような工夫をしているのか」を共有できる貴重な機会です。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="section-padding bg-[#F5F1F0]">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div class="text-left">
+                    <h2 class="text-4xl md:text-5xl">Program</h2>
+                    <p class="text-brand-400">主なテーマと内容</p>
+                </div>
+                <div class="hidden md:block text-right">
+                    <span class="text-xs uppercase tracking-widest text-brand-300">Curriculum v1.0</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Program 1 -->
+                <div class="glass-card p-8 flex flex-col h-full">
+                    <div class="mb-6 w-12 h-12 bg-brand-500 rounded-xl flex items-center justify-center text-white">
+                        <i data-lucide="refresh-cw"></i>
+                    </div>
+                    <h3 class="text-2xl mb-4">GOTS Version 8</h3>
+                    <p class="text-brand-600 mb-6 flex-grow">最新動向とポイント解説。次期バージョンへの移行準備と変更点の重要性を掘り下げます。</p>
+                    <div class="pt-4 border-t border-brand-100 flex items-center gap-2 text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-400"></span> 最新動向解説
+                    </div>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="glass-card p-8 flex flex-col h-full">
+                    <div class="mb-6 w-12 h-12 bg-brand-500 rounded-xl flex items-center justify-center text-white">
+                        <i data-lucide="file-check"></i>
+                    </div>
+                    <h3 class="text-2xl mb-4">FSC認証</h3>
+                    <p class="text-brand-600 mb-6 flex-grow">実务対応の徹底解説。現場でのトレーサビリティ管理やラベル使用の注意点を共有します。</p>
+                    <div class="pt-4 border-t border-brand-100 flex items-center gap-2 text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-400"></span> 実務フロー確認
+                    </div>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="glass-card p-8 flex flex-col h-full">
+                    <div class="mb-6 w-12 h-12 bg-brand-500 rounded-xl flex items-center justify-center text-white">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="text-2xl mb-4">MMS ディスカッション</h3>
+                    <p class="text-brand-600 mb-6 flex-grow">Materials Matter Standardに関する分組ディスカッション。各社の課題をテーブルごとに議論します。</p>
+                    <div class="pt-4 border-t border-brand-100 flex items-center gap-2 text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-400"></span> 分組討論形式
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section id="details" class="section-padding">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-brand-900 text-[#2C3E50] rounded-[32px] overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12 bg-brand-800">
+                    <h2 class="text-4xl mb-8">Event Details</h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <i data-lucide="calendar" class="w-6 h-6 text-brand-200 mt-1"></i>
+                            <div>
+                                <p class="text-brand-200 text-sm uppercase">日時</p>
+                                <p class="text-xl">2026年8月7日（金）</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-brand-200 mt-1"></i>
+                            <div>
+                                <p class="text-brand-200 text-sm uppercase">会場</p>
+                                <p class="text-xl">IDFL JAPAN 会場</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i data-lucide="layers" class="w-6 h-6 text-brand-200 mt-1"></i>
+                            <div>
+                                <p class="text-brand-200 text-sm uppercase">形式</p>
+                                <p class="text-xl">グループディスカッション形式</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 p-12 flex flex-col justify-center">
+                    <p class="text-brand-100 mb-6 leading-relaxed">
+                        当日は軽食・お飲み物もご用意しております。自社の生地・素材サンプルをご持参いただき、現場視点での意見交換も可能です。リラックスした雰囲気の中でご参加ください。
+                    </p>
+                    <a href="/cdn-cgi/l/email-protection#234a4d454c0e494253424d634a47454f0d404c4e" class="bg-white text-brand-900 py-4 px-8 rounded-xl font-bold text-center hover:bg-brand-50 transition-colors">
+                        参加予約を送る
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience -->
+    <section class="section-padding bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl mb-12">こんな方におすすめ</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-6 border border-brand-100 rounded-2xl flex items-center gap-4 text-left">
+                    <i data-lucide="check-circle-2" class="text-brand-500 w-6 h-6 flex-shrink-0"></i>
+                    <span>GOTS V8への対応に不安がある方</span>
+                </div>
+                <div class="p-6 border border-brand-100 rounded-2xl flex items-center gap-4 text-left">
+                    <i data-lucide="check-circle-2" class="text-brand-500 w-6 h-6 flex-shrink-0"></i>
+                    <span>FSC認証の実務をより深く理解したい方</span>
+                </div>
+                <div class="p-6 border border-brand-100 rounded-2xl flex items-center gap-4 text-left">
+                    <i data-lucide="check-circle-2" class="text-brand-500 w-6 h-6 flex-shrink-0"></i>
+                    <span>MMSへの移行・対応を検討されている方</span>
+                </div>
+                <div class="p-6 border border-brand-100 rounded-2xl flex items-center gap-4 text-left">
+                    <i data-lucide="check-circle-2" class="text-brand-500 w-6 h-6 flex-shrink-0"></i>
+                    <span>他社の取り組み事例を知りたい方</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-050 py-20 border-t border-brand-100">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="flex flex-col items-center gap-6">
+                <p class="text-2xl font-serif">皆様のご参加を心よりお待ちしております。</p>
+                <div class="w-12 h-[1px] bg-brand-300"></div>
+                <p class="text-brand-400 text-sm">© 2026 IDFL JAPAN | International Down and Feather Laboratory</p>
+               
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Smooth scroll
+        document.querySelectorAll(`a[href^="#"]`).forEach(anchor => {
+            anchor.addEventListener(`click`, function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute(`href`)).scrollIntoView({
+                    behavior: `smooth`
+                });
+            });
+        });
+
+        // Simple scroll reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = `1`;
+                    entry.target.style.transform = `translateY(0)`;
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll(`.glass-card, .p-6.border`).forEach(el => {
+            el.style.opacity = `0`;
+            el.style.transform = `translateY(20px)`;
+            el.style.transition = `all 0.6s ease-out`;
+            observer.observe(el);
+        });
+    </script>
+    <script src="https://cdn.kuse.ai/sdk.prd.js"></script>
+</body>
+</html></html>
